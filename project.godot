@@ -1,0 +1,27 @@
+; Godot 4.6.3 Standard
+config_version=5
+
+[application]
+config/name="春字微斜"
+config/version="0.8.27"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Watchfort"
+run/main_scene="res://main.tscn"
+
+[audio]
+general/text_to_speech=false
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[gui]
+theme/custom_font="res://fonts/LXGWWenKai-Regular.ttf"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.06, 0.10, 0.11, 1)
